@@ -1,2 +1,2 @@
 # Hanz
-Desarrollo web frontend con html y javascrip , Estudiante de ing de software 
+Desarrollo web frontend con html  , Estudiante de ing de software 
